@@ -1,0 +1,27 @@
+*{box-sizing:border-box;margin:0}
+html{background:#02050f}
+body{min-height:100vh;color:#eee3fa;text-align:center;font:italic 500 clamp(16px,4.2vw,20px)/1.35 "Cormorant Garamond",Georgia,serif;background:radial-gradient(circle at 50% 0,#0b1c47,#02050f 70%) fixed}
+canvas{display:block;width:100%}
+main{max-width:620px;margin:auto;padding:8px 22px calc(70px + env(safe-area-inset-bottom))}
+h1,h2{font-family:"Grenze Gotisch",Georgia,serif;font-style:normal;font-weight:500;color:#ffd0e6;text-shadow:0 0 16px #ff5fa8}
+h1{font-size:clamp(34px,9vw,52px)} h2{font-size:clamp(24px,6.4vw,34px);margin-top:22px}
+p{margin-top:13px}
+main>*{opacity:0;transform:translateY(8px);filter:blur(4px);transition:2.2s}
+main>.on{opacity:1;transform:none;filter:none}
+button{position:fixed;z-index:2;cursor:pointer;color:#ffe3f1;border:1px solid #ffacd2;background:#14102ecc;box-shadow:0 0 24px #ff5fa877}
+#open{left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;padding:16px 36px;border-radius:40px;font:500 26px "Grenze Gotisch",Georgia,serif;transition:opacity 1.2s}
+#open.gone{opacity:0;pointer-events:none}
+#mute{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:40px;height:40px;border-radius:50%;font-size:18px}
+#mute.off{opacity:.45;text-decoration:line-through}
+canvas{height:100vh}
+#replay{right:64px;bottom:calc(14px + env(safe-area-inset-bottom));width:40px;height:40px;border-radius:50%;font-size:22px}
+body{overflow-x:hidden}
+#closeup{position:fixed;inset:0;z-index:3;overflow:auto;background:#02050f}
+#closeup canvas{width:max(260vw,900px);max-width:none;height:auto}
+@media (min-width:800px){#closeup canvas{width:900px;margin:auto}}
+#letter>*{transition-duration:2.8s}
+body.wide #letter{position:absolute;top:0;right:2%;width:31%;height:max(100vh,600px);margin:0;padding:0 0 40px;display:flex;flex-direction:column;justify-content:center}
+body.wide p{font-size:clamp(15px,1.4vw,20px)}
+body.wide h1{font-size:clamp(30px,3vw,46px)}
+body.wide h2{font-size:clamp(22px,2.3vw,32px)}
+#trail{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:1;filter:drop-shadow(0 0 4px #ff9fc688)}@media (max-width:899px){#trail{filter:none}}
